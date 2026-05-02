@@ -1,0 +1,38 @@
+{
+  "fruits": [
+    {"name": "Apple", "price": 0.50},
+    {"name": "Banana", "price": 0.30},
+    {"name": "Orange", "price": 0.70},
+    {"name": "Grapes", "price": 2.00}
+  ],
+  "vegetables": [
+    {"name": "Carrot", "price": 0.40},
+    {"name": "Tomato", "price": 0.60},
+    {"name": "Cucumber", "price": 0.50},
+    {"name": "Lettuce", "price": 1.00}
+  ],
+  "dairy": [
+    {"name": "Milk (1L)", "price": 1.20},
+    {"name": "Cheese", "price": 2.50},
+    {"name": "Yogurt", "price": 0.80}
+  ],
+  "bakery": [
+    {"name": "Bread", "price": 1.50},
+    {"name": "Croissant", "price": 0.90},
+    {"name": "Bagel", "price": 1.00}
+  ],
+  "meat": [
+    {"name": "Chicken Breast (500g)", "price": 4.50},
+    {"name": "Pork Sausage", "price": 3.50}
+  ],
+  "beverages": [
+    {"name": "Orange Juice (1L)", "price": 1.80},
+    {"name": "Water Bottle", "price": 0.50},
+    {"name": "Coffee", "price": 3.00}
+  ],
+  "snacks": [
+    {"name": "Chocolate Bar", "price": 1.20},
+    {"name": "Chips", "price": 1.50},
+    {"name": "Nuts", "price": 2.00}
+  ]
+}
